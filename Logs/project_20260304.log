@@ -1,0 +1,68 @@
+2026-03-04 15:49:33,107 - project - ERROR - vector_store.py:89 - [加载数据库]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\扫地机器人100问.pdf内容加载失败，`pypdf` package not found, please install it with `pip install pypdf`
+Traceback (most recent call last):
+  File "C:\Users\Rioc\Desktop\VSCodeProject\AgentProject\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 359, in lazy_parse
+    import pypdf
+ModuleNotFoundError: No module named 'pypdf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\rag\vector_store.py", line 70, in load_document
+    documents = get_file_documents(path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\rag\vector_store.py", line 54, in get_file_documents
+    return pdf_loader(filepath)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\utils\file_hanlder.py", line 50, in pdf_loader
+    return PyPDFLoader(filepath, passwd).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rioc\Desktop\VSCodeProject\AgentProject\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rioc\Desktop\VSCodeProject\AgentProject\.venv\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "C:\Users\Rioc\Desktop\VSCodeProject\AgentProject\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 361, in lazy_parse
+    raise ImportError(
+ImportError: `pypdf` package not found, please install it with `pip install pypdf`
+2026-03-04 15:49:36,223 - project - INFO - vector_store.py:85 - [加载数据库]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\扫地机器人100问2.txt内容加载成功
+2026-03-04 15:49:39,918 - project - INFO - vector_store.py:85 - [加载数据库]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\扫拖一体机器人100问.txt内容加载成功
+2026-03-04 15:49:46,499 - project - INFO - vector_store.py:85 - [加载数据库]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\故障排除.txt内容加载成功
+2026-03-04 15:49:50,618 - project - INFO - vector_store.py:85 - [加载数据库]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\维护保养.txt内容加载成功
+2026-03-04 15:49:54,039 - project - INFO - vector_store.py:85 - [加载数据库]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\选购指南.txt内容加载成功
+2026-03-04 15:50:23,954 - project - ERROR - vector_store.py:89 - [加载数据库]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\扫地机器人100问.pdf内容加载失败，`pypdf` package not found, please install it with `pip install pypdf`
+Traceback (most recent call last):
+  File "C:\Users\Rioc\Desktop\VSCodeProject\AgentProject\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 359, in lazy_parse
+    import pypdf
+ModuleNotFoundError: No module named 'pypdf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\rag\vector_store.py", line 70, in load_document
+    documents = get_file_documents(path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\rag\vector_store.py", line 54, in get_file_documents
+    return pdf_loader(filepath)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\utils\file_hanlder.py", line 50, in pdf_loader
+    return PyPDFLoader(filepath, passwd).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rioc\Desktop\VSCodeProject\AgentProject\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rioc\Desktop\VSCodeProject\AgentProject\.venv\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "C:\Users\Rioc\Desktop\VSCodeProject\AgentProject\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 361, in lazy_parse
+    raise ImportError(
+ImportError: `pypdf` package not found, please install it with `pip install pypdf`
+2026-03-04 15:50:23,954 - project - INFO - vector_store.py:66 - [加载数据]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\扫地机器人100问2.txt已经被加载入数据中，跳过
+2026-03-04 15:50:23,954 - project - INFO - vector_store.py:66 - [加载数据]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\扫拖一体机器人100问.txt已经被加载入数据中，跳过
+2026-03-04 15:50:23,954 - project - INFO - vector_store.py:66 - [加载数据]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\故障排除.txt已经被加载入数据中，跳过
+2026-03-04 15:50:23,954 - project - INFO - vector_store.py:66 - [加载数据]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\维护保养.txt已经被加载入数据中，跳过
+2026-03-04 15:50:23,970 - project - INFO - vector_store.py:66 - [加载数据]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\选购指南.txt已经被加载入数据中，跳过
+2026-03-04 15:52:13,573 - project - INFO - vector_store.py:85 - [加载数据库]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\扫地机器人100问.pdf内容加载成功
+2026-03-04 15:52:13,573 - project - INFO - vector_store.py:66 - [加载数据]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\扫地机器人100问2.txt已经被加载入数据中，跳过
+2026-03-04 15:52:13,573 - project - INFO - vector_store.py:66 - [加载数据]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\扫拖一体机器人100问.txt已经被加载入数据中，跳过
+2026-03-04 15:52:13,573 - project - INFO - vector_store.py:66 - [加载数据]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\故障排除.txt已经被加载入数据中，跳过
+2026-03-04 15:52:13,573 - project - INFO - vector_store.py:66 - [加载数据]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\维护保养.txt已经被加载入数据中，跳过
+2026-03-04 15:52:13,573 - project - INFO - vector_store.py:66 - [加载数据]c:\Users\Rioc\Desktop\VSCodeProject\AgentProject\data\选购指南.txt已经被加载入数据中，跳过

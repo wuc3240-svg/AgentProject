@@ -33,6 +33,7 @@ def get_file_md5_hex(filepath: str) -> str:
 
 def listdir_with_allowed_type(dirpath: str, allowed_type: tuple[str]) -> tuple[str]:
     """
+    传入文件夹的绝对路径，以及允许的文件类型
     返回文件夹内允许的文件的文件路径列表
     """
     filepaths = []
@@ -42,11 +43,11 @@ def listdir_with_allowed_type(dirpath: str, allowed_type: tuple[str]) -> tuple[s
     
     for f in os.listdir(dirpath):
         if f.endswith(allowed_type):
-            files.append(os.path.join(dirpath, f))  # 获取文件的路径列表而不只是文件名列表
+            filepaths.append(os.path.join(dirpath, f))  # 获取文件的路径列表而不只是文件名列表
     return tuple(filepaths)
 
-def pdf_load(filepath: str, passwd= None) -> list[Document]:
+def pdf_loader(filepath: str, passwd= None) -> list[Document]:
     return PyPDFLoader(filepath, passwd).load()
 
-def txt_load(filepath: str) -> list[Document]:
-    return TextLoader(filepath).load()
+def txt_loader(filepath: str) -> list[Document]:
+    return TextLoader(filepath, encoding= "utf-8").load()
