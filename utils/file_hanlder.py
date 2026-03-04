@@ -1,6 +1,8 @@
 import os
 import hashlib
 from utils.logger_handler import logger
+from langchain_core.documents import Document
+from langchain_community.document_loaders import PyPDFLoader, TextLoader
 
 def get_file_md5_hex(filepath: str) -> str:
     """
@@ -43,8 +45,8 @@ def listdir_with_allowed_type(dirpath: str, allowed_type: tuple[str]) -> tuple[s
             files.append(os.path.join(dirpath, f))  # 获取文件的路径列表而不只是文件名列表
     return tuple(filepaths)
 
-def pdf_load():
-    pass
+def pdf_load(filepath: str, passwd= None) -> list[Document]:
+    return PyPDFLoader(filepath, passwd).load()
 
-def txt_load():
-    pass
+def txt_load(filepath: str) -> list[Document]:
+    return TextLoader(filepath).load()
