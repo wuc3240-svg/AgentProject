@@ -95,7 +95,7 @@ if __name__ == "__main__":
 
     retriever = vs.get_retriever()
 
-    res = retriever.invoke("迷路")
+    res = retriever.invoke("懂你意思")
 
     for r in res:
         print(r.page_content)
