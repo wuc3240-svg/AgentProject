@@ -1,0 +1,64 @@
+2026-03-06 12:21:34,108 - project - INFO - middleware.py:42 - [log_before_model]即将调用模型,带有1条信息
+2026-03-06 12:21:34,110 - project - DEBUG - middleware.py:43 - [log_before_model]HumanMessage | 我这里所在天气下，机器人如何保养
+2026-03-06 12:21:38,804 - project - INFO - middleware.py:20 - [tool monitor]执行工具：get_user_location
+2026-03-06 12:21:38,805 - project - INFO - middleware.py:21 - [tool monitor]传入参数：{}
+2026-03-06 12:21:38,806 - project - INFO - middleware.py:25 - [tool monitor]工具get_user_location调用成功
+2026-03-06 12:21:38,808 - project - INFO - middleware.py:42 - [log_before_model]即将调用模型,带有3条信息
+2026-03-06 12:21:38,809 - project - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 上海
+2026-03-06 12:21:41,912 - project - INFO - middleware.py:20 - [tool monitor]执行工具：get_wether
+2026-03-06 12:21:41,913 - project - INFO - middleware.py:21 - [tool monitor]传入参数：{'location': '上海'}
+2026-03-06 12:21:41,917 - project - INFO - middleware.py:25 - [tool monitor]工具get_wether调用成功
+2026-03-06 12:21:41,919 - project - INFO - middleware.py:42 - [log_before_model]即将调用模型,带有5条信息
+2026-03-06 12:21:41,920 - project - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 上海天气是晴天，气温24摄氏度，空气湿度50%
+2026-03-06 12:21:47,829 - project - INFO - middleware.py:20 - [tool monitor]执行工具：rag_summarize
+2026-03-06 12:21:47,829 - project - INFO - middleware.py:21 - [tool monitor]传入参数：{'query': '扫地机器人在晴天24度50%湿度环境下的保养方法'}
+2026-03-06 12:21:52,668 - project - INFO - middleware.py:25 - [tool monitor]工具rag_summarize调用成功
+2026-03-06 12:21:52,670 - project - INFO - middleware.py:42 - [log_before_model]即将调用模型,带有7条信息
+2026-03-06 12:21:52,670 - project - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 在晴天24度、50%湿度的环境下，属于常规温湿度条件，无特殊环境风险。根据参考资料，应执行以下通用保养措施：每日使用后用干软布擦拭机身外壳，去除灰尘和水渍；每次清扫完成后及时清理防撞条缝隙中的毛发和线头；每日检查边刷旋转是否卡顿，如有异常立即停机清理；使用后将清扫模式调至“待机”以减少电量消耗。该环境未涉及潮湿、多尘、油污等特殊场景，无需额外针对性处理。
+2026-03-06 12:25:07,158 - project - INFO - middleware.py:42 - [log_before_model]即将调用模型,带有1条信息
+2026-03-06 12:25:07,158 - project - DEBUG - middleware.py:43 - [log_before_model]HumanMessage | 在这里的天气下，应该怎么保养机器人
+2026-03-06 12:25:10,497 - project - INFO - middleware.py:20 - [tool monitor]执行工具：get_user_location
+2026-03-06 12:25:10,498 - project - INFO - middleware.py:21 - [tool monitor]传入参数：{}
+2026-03-06 12:25:10,498 - project - INFO - middleware.py:25 - [tool monitor]工具get_user_location调用成功
+2026-03-06 12:25:10,500 - project - INFO - middleware.py:42 - [log_before_model]即将调用模型,带有3条信息
+2026-03-06 12:25:10,500 - project - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 上海
+2026-03-06 12:25:12,093 - project - INFO - middleware.py:20 - [tool monitor]执行工具：get_wether
+2026-03-06 12:25:12,094 - project - INFO - middleware.py:21 - [tool monitor]传入参数：{'location': '上海'}
+2026-03-06 12:25:12,094 - project - INFO - middleware.py:25 - [tool monitor]工具get_wether调用成功
+2026-03-06 12:25:12,098 - project - INFO - middleware.py:42 - [log_before_model]即将调用模型,带有5条信息
+2026-03-06 12:25:12,099 - project - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 上海天气是晴天，气温24摄氏度，空气湿度50%
+2026-03-06 12:25:14,869 - project - INFO - middleware.py:20 - [tool monitor]执行工具：rag_summarize
+2026-03-06 12:25:14,870 - project - INFO - middleware.py:21 - [tool monitor]传入参数：{'query': '晴天24度湿度50%环境下扫地机器人保养方法'}
+2026-03-06 12:25:19,781 - project - INFO - middleware.py:25 - [tool monitor]工具rag_summarize调用成功
+2026-03-06 12:25:19,785 - project - INFO - middleware.py:42 - [log_before_model]即将调用模型,带有7条信息
+2026-03-06 12:25:19,785 - project - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 在晴天24度、湿度50%的环境下，扫地机器人保养应遵循通用基础维护要求：每日使用后用干软布擦拭机身外壳，去除灰尘和水渍；每次清扫完成后及时清理防撞条缝隙中的毛发和线头；每日检查边刷旋转是否卡顿，如有异常立即停机清理；日常使用后将清扫模式调至“待机”以减少电量消耗。该环境未在参考资料中被特别归类，因此无需执行特殊环境（如地毯、厨房、卫生间等）下的额外保养措施。
+2026-03-06 12:28:35,076 - project - INFO - middleware.py:42 - [log_before_model]即将调用模型,带有1条信息
+2026-03-06 12:28:35,076 - project - DEBUG - middleware.py:43 - [log_before_model]HumanMessage | 帮我生成机器人的使用报告
+2026-03-06 12:28:38,696 - project - INFO - middleware.py:20 - [tool monitor]执行工具：get_user_id
+2026-03-06 12:28:38,698 - project - INFO - middleware.py:21 - [tool monitor]传入参数：{}
+2026-03-06 12:28:38,698 - project - INFO - middleware.py:25 - [tool monitor]工具get_user_id调用成功
+2026-03-06 12:28:38,780 - project - INFO - middleware.py:42 - [log_before_model]即将调用模型,带有3条信息
+2026-03-06 12:28:38,781 - project - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 1003
+2026-03-06 12:28:39,957 - project - INFO - middleware.py:20 - [tool monitor]执行工具：get_current_month
+2026-03-06 12:28:39,957 - project - INFO - middleware.py:21 - [tool monitor]传入参数：{}
+2026-03-06 12:28:39,958 - project - INFO - middleware.py:25 - [tool monitor]工具get_current_month调用成功
+2026-03-06 12:28:40,052 - project - INFO - middleware.py:42 - [log_before_model]即将调用模型,带有5条信息
+2026-03-06 12:28:40,054 - project - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 2025-01
+2026-03-06 12:28:45,116 - project - INFO - middleware.py:20 - [tool monitor]执行工具：fill_cotext_for_report
+2026-03-06 12:28:45,118 - project - INFO - middleware.py:21 - [tool monitor]传入参数：{}
+2026-03-06 12:28:45,118 - project - INFO - middleware.py:25 - [tool monitor]工具fill_cotext_for_report调用成功
+2026-03-06 12:28:45,412 - project - INFO - middleware.py:42 - [log_before_model]即将调用模型,带有7条信息
+2026-03-06 12:28:45,413 - project - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | fill_cotext_for_report已调用
+2026-03-06 12:28:47,741 - project - INFO - middleware.py:20 - [tool monitor]执行工具：get_external_data
+2026-03-06 12:28:47,742 - project - INFO - middleware.py:21 - [tool monitor]传入参数：{'user_id': '1003', 'time': '2025-01'}
+2026-03-06 12:28:47,745 - project - INFO - middleware.py:25 - [tool monitor]工具get_external_data调用成功
+2026-03-06 12:28:49,066 - project - INFO - middleware.py:42 - [log_before_model]即将调用模型,带有9条信息
+2026-03-06 12:28:49,066 - project - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | {"特征": "90㎡ | 1狗 | 短毛地毯", "效率": "毛发清理:92%\\n地毯增压使用:15次/月", "耗材": "胶刷更换:剩余25天\\n尘盒容量:每日清理", "对比": "毛发处理效率前15%"}
+2026-03-06 12:28:51,611 - project - INFO - middleware.py:20 - [tool monitor]执行工具：rag_summarize
+2026-03-06 12:28:51,611 - project - INFO - middleware.py:21 - [tool monitor]传入参数：{'query': '扫地机器人毛发清理和地毯清洁保养建议'}
+2026-03-06 12:28:59,277 - project - INFO - middleware.py:25 - [tool monitor]工具rag_summarize调用成功
+2026-03-06 12:29:01,346 - project - INFO - middleware.py:42 - [log_before_model]即将调用模型,带有11条信息
+2026-03-06 12:29:01,346 - project - DEBUG - middleware.py:43 - [log_before_model]ToolMessage | 针对毛发清理：每次清扫后立即清理主刷、边刷及防撞条缝隙中的毛发和线头，使用剪刀剪断缠绕物，勿强行拉扯；若主刷具防缠绕设计，可用梳齿快速剥离毛发；宠物家庭需每次清扫后全面清理主刷、尘盒和拖布，并缩短耗材更换周期50%。  
+针对地毯清洁保养：使用地毯增压功能后，检查主刷及增压模块是否复位，无卡顿或异响；每周清理地毯边缘灰尘，避免漏扫；每月检查吸力调节模块，确保各档位切换正常。
+2026-03-06 12:32:13,699 - project - INFO - middleware.py:42 - [log_before_model]即将调用模型,带有1条信息
+2026-03-06 12:32:13,699 - project - DEBUG - middleware.py:43 - [log_before_model]HumanMessage | 你有记忆能力吗，知道我上一句话问的什么吗
